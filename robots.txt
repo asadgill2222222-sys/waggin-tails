@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://waggin-tails.vercel.app/sitemap.xml
+Sitemap: https://waggin-tails-uae.vercel.app/sitemap.xml

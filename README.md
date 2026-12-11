@@ -23,7 +23,7 @@ The sitemap lists these ten pages. Missing URLs use `404.html`.
 
 Import the repository with the **Other** framework preset. Use the repository root, leave the install and build commands empty, and set the output directory to `.`.
 
-The initial site URL is `https://waggin-tails.vercel.app/`. When connecting a permanent domain, run the following command from the repo and redeploy the updated files.
+The initial site URL is `https://waggin-tails-uae.vercel.app/`. When connecting a permanent domain, run the following command from the repo and redeploy the updated files.
 
 ```sh
 node scripts/set-site-url.mjs https://real-domain
