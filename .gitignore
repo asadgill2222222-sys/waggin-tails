@@ -1,0 +1,16 @@
+node_modules/
+qa/node_modules
+.hallmark/
+screenshots/
+lighthouse/
+*.log
+.vercel/
+/check.log
+/contrast.md
+/hero-contrast.md
+/hero-brightness.md
+/lighthouse-summary.md
+/sloplint-summary.md
+/links.log
+/copy.log
+/image-dupes.log
